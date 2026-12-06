@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest a new segment, theme or option
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Proposed solution
+      description: What should it show or do? Which Claude Code field provides the data?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: checkboxes
+    id: optin
+    attributes:
+      label: Scope
+      options:
+        - label: I understand new segments are opt-in and the default line stays compact
