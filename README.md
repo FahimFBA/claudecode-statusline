@@ -1,5 +1,7 @@
 # claudecode-statusline
 
+[![ARL check](https://arlcoin.io/api/v1/verifications/0xea3506e49c501f655a597e576e39776925d2f9259f33dd733d6bec517204e2f7/badge.svg)](https://arlcoin.io/verify/?id=0xea3506e49c501f655a597e576e39776925d2f9259f33dd733d6bec517204e2f7)
+
 <p align="center">
   <img src="img/preview.png" alt="claudecode-statusline preview" width="720"/>
 </p>
