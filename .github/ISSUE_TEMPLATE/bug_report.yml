@@ -1,0 +1,51 @@
+name: Bug report
+description: Something is broken or looks wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what did you see instead? Screenshots help.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Run ./install.sh and choose ...
+        2. Start Claude Code
+        3. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options: [macOS, Linux, Windows]
+    validations:
+      required: true
+  - type: input
+    id: node
+    attributes:
+      label: Node.js version
+      description: Output of `node --version`
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Statusline version
+      description: Output of `node ~/.claude/hooks/caveman-statusline.js --version`
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Install mode
+      options: [Default, Custom, Install all, Update from 1.x, Not sure]
+  - type: textarea
+    id: settings
+    attributes:
+      label: statusLine entry from settings.json
+      description: Paste only the `statusLine` block. Remove anything private.
+      render: json
